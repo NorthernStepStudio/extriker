@@ -1,0 +1,245 @@
+Phaser
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+YUN_AI_REPORT_BEGIN
+{
+	"failed": [],
+	"ok": true,
+	"scenarios": [
+		{
+			"detail": "lane=276.0 safe=false",
+			"id": "A_CENTER_DEFENDER",
+			"ok": true
+		},
+		{
+			"detail": "lane=876.0 margin=1.16742323020271",
+			"id": "B_LEFT_DEFENDER",
+			"ok": true
+		},
+		{
+			"detail": "lane=276.0 margin=1.16742323020271",
+			"id": "C_RIGHT_DEFENDER",
+			"ok": true
+		},
+		{
+			"detail": "still=-0.165 closing=-0.29",
+			"id": "D_MOVING_DEFENDER",
+			"ok": true
+		},
+		{
+			"detail": "unsafe_lanes=4 forced=0",
+			"id": "E_NO_SAFE_LANE",
+			"ok": true
+		},
+		{
+			"detail": "eta=0.24 opened=true margin=1.765",
+			"id": "F_AUTOMATIC_HELP",
+			"ok": true
+		},
+		{
+			"detail": "near=0.43185646057129 far=2.83487213134766 no_tube=nan",
+			"id": "G_HUMAN_CALL",
+			"ok": true
+		},
+		{
+			"detail": "threat_y=128.0 slack=34.0",
+			"id": "H_HELPER_SAFETY",
+			"ok": true
+		},
+		{
+			"detail": "safe=false margin=-0.38",
+			"id": "I_AI_TEAMMATE_FAIRNESS",
+			"ok": true
+		},
+		{
+			"detail": "lane1=184.0 lane2=184.0",
+			"id": "J_WING_BAIT",
+			"ok": true
+		},
+		{
+			"detail": "tubes=[0, 1, 2]",
+			"id": "K_OUTBOUND_TRIP",
+			"ok": true
+		},
+		{
+			"detail": "tubes=[2, 1, 0]",
+			"id": "L_RETURN_TRIP",
+			"ok": true
+		},
+		{
+			"detail": "lat=576.0 long=618.0 stay=576.0 block=533.5 spine_safe=false",
+			"id": "M_SPINE",
+			"ok": true
+		},
+		{
+			"detail": "through=162.0 wall=155.5 patrol=(400.0, 198.0)",
+			"id": "M_TUBE_WALK",
+			"ok": true
+		},
+		{
+			"detail": "aim=400.0 chase_run=true chase_hang=false eta=0.55",
+			"id": "M_DEFENDER_CHASE",
+			"ok": true
+		},
+		{
+			"detail": "ys=[190.0, 320.0, 450.0]",
+			"id": "N_DEFENDER_LINES",
+			"ok": true
+		},
+		{
+			"detail": "speed=200.0",
+			"id": "O_SPEED",
+			"ok": true
+		},
+		{
+			"detail": "parked_eta=0.615 chasing_eta=0.99 safe=true",
+			"id": "P_CUT_BEHIND",
+			"ok": true
+		},
+		{
+			"detail": "head_on_safe=false best=876.0",
+			"id": "Q_PARKED_DEFENDER",
+			"ok": true
+		},
+		{
+			"detail": "right=(1.0, 0.0) fwd=(0.0, 1.0) diag=(0.911922, 0.410365) len=1.0",
+			"id": "R_INPUT_FEEL",
+			"ok": true
+		},
+		{
+			"detail": "step=13.3 flip=-186.7 reverse_s=0.500",
+			"id": "S_HUMAN_RESPONSE",
+			"ok": true
+		}
+	],
+	"soak": {
+		"ai_teammate_topes_while_human_primary": 0,
+		"attacker_attempts": 80,
+		"call_attempts": 17,
+		"call_helper_response_success": 14,
+		"completed_round_trips": 10,
+		"feints_that_opened_lane": 14,
+		"forced_recovery_count": 17,
+		"stalls": 17,
+		"successful_tube_crossings": 63,
+		"tags": 0,
+		"unsafe_commit_count": 0
+	}
+}
+YUN_AI_REPORT_END
+YUN_AI_OK
+The MIT License (MIT)
+
+Copyright (c) 2024 Richard Davey, Phaser Studio Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Bangers font
+Copyright 2010 The Bangers Project Authors (https://github.com/googlefonts/bangers)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
